@@ -8,6 +8,8 @@
 - Removed the repository policy docs and the Russian and Simplified Chinese
   translations.
 - Enabled strict Node.js assertions across the test suite.
+- Updated Oxlint to 1.96.0, `oxlint-tsgolint` to 7.0.2009, and the Node.js 22
+  type definitions to 22.20.7.
 
 ## 2.1.5
 
