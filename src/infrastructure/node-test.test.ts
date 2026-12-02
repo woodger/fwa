@@ -1,4 +1,4 @@
-import assert from 'node:assert';
+import { strict as assert } from 'node:assert';
 import { PassThrough, Writable } from 'node:stream';
 import nodeTest, {
   describe,
