@@ -65,4 +65,4 @@ Use `fwa` when a project needs a runner that:
 
 ## License
 
-`fwa` is licensed under the [MIT License](LICENSE).
+Licensed under the [MIT License](LICENSE).
